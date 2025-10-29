@@ -1,9 +1,7 @@
 const metadata = {
-  title: 'Personal Template',
-  description: 'Personal template used to more quickly build applications.',
-  keywords: [
-    
-  ],
+  title: 'Circle Animation',
+  description: 'Circle Animation project where I utilize React Spring + TypeScript to create a circle animation.',
+  keywords: [],
   authors: [{ name: 'Andrew Chupka' }],
   robots: 'index, follow',
   icons: {
@@ -26,8 +24,8 @@ const metadata = {
   },
   manifest: '/favicons/site.webmanifest',
   openGraph: {
-    title: 'Personal Template',
-    description: 'Personal template used to more quickly build applications.',
+    title: 'Circle Animation',
+    description: 'Circle Animation project where I utilize React Spring + TypeScript to create a circle animation.',
     url: 'https://example.com',
     images: [
       {
@@ -40,8 +38,8 @@ const metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Personal Template',
-    description: 'Personal template used to more quickly build applications.',
+    title: 'Circle Animation',
+    description: 'Circle Animation project where I utilize React Spring + TypeScript to create a circle animation.',
     images: ['/og-image.png']
   },
 };
